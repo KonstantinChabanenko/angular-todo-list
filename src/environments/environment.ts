@@ -1,4 +1,4 @@
-export const environment = {
+export const environment: any = {
   firebase: {
     apiKey: 'AIzaSyAw7AoaEkZSpx_aQ16klNmO3bQiqfz8k-Q',
     authDomain: 'todo-list-3eb1b.firebaseapp.com',

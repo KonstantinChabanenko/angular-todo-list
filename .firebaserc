@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "todo-list-3eb1b"
+  },
+  "targets": {
+    "todo-list-3eb1b": {
+      "hosting": {
+        "angular-todo-list": [
+          "todo-list-3eb1b"
+        ]
+      }
+    }
+  }
+}
